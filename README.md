@@ -33,7 +33,7 @@
 <tr>
 <td width="25%" align="center"><a href="https://wesleyprado.codemages.com.br/casos/contestacao-de-fatura"><strong>~3% → &lt;0,5%</strong></a><br /><sub>protocolos de contestação sem reembolso</sub></td>
 <td width="25%" align="center"><a href="https://wesleyprado.codemages.com.br/casos/correcao-em-massa"><strong>~600 mil</strong></a><br /><sub>contratos corrigidos com Batch Apex</sub></td>
-<td width="25%" align="center"><a href="https://wesleyprado.codemages.com.br/casos/motor-de-catalogo"><strong>1 chamada por oferta</strong></a><br /><sub>para não estourar o limite de SOQL</sub></td>
+<td width="25%" align="center"><a href="https://wesleyprado.codemages.com.br/casos/motor-de-catalogo"><strong>100 SOQL</strong></a><br /><sub>o limite por transação: o lote do pacote falhava e isolei cada preço na sua</sub></td>
 <td width="25%" align="center"><a href="https://www.salesforce.com/trailblazer/wesprado"><strong>5</strong></a><br /><sub>certificações Salesforce</sub></td>
 </tr>
 </table>
