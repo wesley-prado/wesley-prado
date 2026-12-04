@@ -51,8 +51,8 @@
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=wesley-prado&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F55308332%3Fu%3Dd16e93d4d4465acc6b947cdd4e65ccc6f5785e90%26v%3D4&repos=wesley-prado%2FApex-Mocks-Presentation%2Cwesley-prado%2FMoviee-backend%2Cwesley-prado%2Fwallpaper-wavygrass-clock&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=wesley-prado&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F55308332%3Fu%3Dd16e93d4d4465acc6b947cdd4e65ccc6f5785e90%26v%3D4&repos=wesley-prado%2FApex-Mocks-Presentation%2Cwesley-prado%2FMoviee-backend%2Cwesley-prado%2Fwallpaper-wavygrass-clock&v=recruiter-projects-1&mode=dark" width="100%" alt="Wesley Prado selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=wesley-prado&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F55308332%3Fu%3Dd16e93d4d4465acc6b947cdd4e65ccc6f5785e90%26v%3D4&repos=wesley-prado%2FApex-Mocks-Presentation%2Cwesley-prado%2FMoviee-backend&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=wesley-prado&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F55308332%3Fu%3Dd16e93d4d4465acc6b947cdd4e65ccc6f5785e90%26v%3D4&repos=wesley-prado%2FApex-Mocks-Presentation%2Cwesley-prado%2FMoviee-backend&v=recruiter-projects-1&mode=dark" width="100%" alt="Wesley Prado selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
@@ -66,9 +66,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/wesley-prado/Moviee-backend">Moviee-backend</a></h3><p>Em construção: back-end para reserva de assentos de cinema. A reserva em si ainda não está implementada.</p><p><sub>Java 21 · Spring Boot</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/wesley-prado/wallpaper-wavygrass-clock">wallpaper-wavygrass-clock</a></h3><p>Wallpaper Engine com grama ondulante, dia da semana e hora.</p><p><sub>JavaScript</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/wesley-prado/Desafio-Nginx-com-Node.js">Desafio-Nginx-com-Node.js</a></h3><p>Desafio de proxy reverso Nginx para um servidor Node.js.</p><p><sub>JavaScript</sub></p></td>
+<td width="100%" valign="top"><h3><a href="https://github.com/wesley-prado/Moviee-backend">Moviee-backend</a></h3><p>Em construção: back-end para reserva de assentos de cinema. A reserva em si ainda não está implementada.</p><p><sub>Java 21 · Spring Boot</sub></p></td>
 </tr>
 </table>
 
