@@ -23,7 +23,7 @@
 <tr>
 <td width="33%" valign="top"><h3>Atuação</h3><p>Apex · LWC · Flow · OmniStudio (Vlocity)</p></td>
 <td width="33%" valign="top"><h3>Certificações</h3><p><strong>Salesforce Certified Platform Developer II</strong><br /><strong>Salesforce Certified Omnistudio Developer</strong><br />Salesforce Certified JavaScript Developer<br />Salesforce Certified Platform Developer<br />Salesforce Certified Platform Foundations</p></td>
-<td width="33%" valign="top"><h3>Agentforce</h3><p>Agentforce Developer em andamento. Superbadge Apex for Agentforce concluída (out. 2026).</p></td>
+<td width="33%" valign="top"><h3>Agentforce</h3><p>Trilha Agentblazer Champion 2026 em andamento. Superbadge Apex for Agentforce concluída (out. 2026).</p></td>
 </tr>
 </table>
 
